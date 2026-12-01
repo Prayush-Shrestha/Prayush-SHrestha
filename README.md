@@ -1,10 +1,11 @@
-<div align="center"><img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI and Machine Learning, Data Analytics, Data Engineering, Cloud, Web, App and Game Development" /><a href="https://github.com/Prayush-Shrestha">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=2E8B6A&center=true&vCenter=true&width=700&height=45&lines=Building+useful+software.;Exploring+intelligent+systems.;Turning+data+into+insights." alt="Building useful software. Exploring intelligent systems. Turning data into insights." />
-</a>
-<a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
-<a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=for-the-badge&logo=gmail&logoColor=F4F4E9" alt="Email"/></a>
-</div>01 / About Me
+<div align="center"><img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI and Machine Learning, Data Analytics, Data Engineering, Cloud, Web, App and Game Development" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1100&color=2E8B6A&center=true&vCenter=true&width=1000&height=55&lines=Building+Web+Applications+%26+Software.;Developing+Mobile+Apps+%26+Application+Experiences.;Creating+2D+%26+3D+Games+and+Interactive+Systems.;Exploring+Artificial+Intelligence+%26+Machine+Learning.;Working+with+Data+Analytics+%26+Data+Visualization.;Building+Data+Pipelines+%26+Engineering+Solutions.;Learning+Cloud+Computing+%26+Modern+Technologies." alt="Building web applications and software. Developing apps. Creating 2D and 3D games. Exploring AI and machine learning, data analytics, data engineering and cloud computing." />
+<table align="center">
+<tr>
+<td><a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a></td>
+<td><a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a></td>
+<td><a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=for-the-badge&logo=gmail&logoColor=F4F4E9" alt="Email"/></a></td>
+</tr>
+</table></div>01 / About Me
 Hi, I'm Prayush Shrestha, a BSc (Hons) Computing student and software developer based in Kathmandu, Nepal.
 
 I like turning ideas into practical software, from full-stack web applications to machine learning experiments and data analysis. My interests meet at software development, software engineering, web development, application development, game development, AI and machine learning, data analytics, data engineering and cloud engineering.
@@ -284,8 +285,8 @@ Calculator	Calculator application built with Python
 
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prayush-Shrestha&bg_color=101B18&color=A8DCC2&line=8FCBB0&point=F4F4E9&area=true&hide_border=true" alt="GitHub contribution activity graph"/></div>08 / Connect With Me
-<div align="center">I'm always interested in learning, building projects and connecting with people
-in software development, AI and data.
+<div align="center">I'm interested in building web applications, mobile apps, desktop software and 2D/3D games,
+while exploring AI and machine learning, data analytics, data engineering and cloud technologies.
 
 <a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
