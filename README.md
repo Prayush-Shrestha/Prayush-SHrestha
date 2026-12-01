@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Application, Game development" />
+<img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Apps, Game development" />
 
 <a href="https://github.com/Prayush-Shrestha">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=2E8B6A&center=true&vCenter=true&width=700&height=45&lines=Building+useful+software.;Exploring+intelligent+systems.;Turning+data+into+insights." alt="Building useful software. Exploring intelligent systems. Turning data into insights." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=2E8B6A&center=true&vCenter=true&width=700&height=45&lines=Building+useful+software.;Exploring+intelligent+systems.;Turning+data+into+insights." alt="Building useful software, Mobile Apps, Games. Exploring intelligent systems. Turning data into insights." />
 </a>
 
 <br/>
