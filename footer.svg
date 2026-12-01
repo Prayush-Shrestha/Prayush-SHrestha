@@ -1,91 +1,204 @@
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170">
-  <defs>
-    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#101B18">
-        <animate attributeName="stop-color"
-          values="#101B18;#183B32;#101B18"
-          dur="12s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#183B32"/>
-      <stop offset="100%" stop-color="#244D40"/>
-    </linearGradient>
+<defs>
+  <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#071510">
+      <animate attributeName="stop-color"
+        values="#071510;#183B32;#071510"
+        dur="22s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="55%" stop-color="#183B32"/>
+    <stop offset="100%" stop-color="#101B18"/>
+  </linearGradient>
 
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8FCBB0" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#A8DCC2"/>
-      <stop offset="100%" stop-color="#8FCBB0" stop-opacity="0"/>
-    </linearGradient>
+  <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#8FCBB0" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#C0F5D8"/>
+    <stop offset="100%" stop-color="#8FCBB0" stop-opacity="0"/>
+  </linearGradient>
 
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#A8DCC2" stop-opacity=".2"/>
-      <stop offset="100%" stop-color="#A8DCC2" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
+  <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#A8DCC2" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#A8DCC2" stop-opacity=".7"/>
+    <stop offset="100%" stop-color="#A8DCC2" stop-opacity="0"/>
+  </linearGradient>
 
-  <rect width="1200" height="170" rx="16" fill="url(#background)"/>
+  <radialGradient id="glow">
+    <stop offset="0%" stop-color="#A8DCC2" stop-opacity=".2"/>
+    <stop offset="100%" stop-color="#A8DCC2" stop-opacity="0"/>
+  </radialGradient>
 
-  <!-- Ambient glow -->
+  <filter id="softGlow">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+
+  <clipPath id="frame">
+    <rect width="1200" height="170" rx="16"/>
+  </clipPath>
+</defs>
+
+<g clip-path="url(#frame)">
+
+  <!-- Background -->
+  <rect width="1200" height="170" fill="url(#background)"/>
+
+  <!-- Ambient lighting -->
   <circle cx="100" cy="150" r="120" fill="url(#glow)">
-    <animate attributeName="r" values="100;140;100" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="r"
+      values="100;145;100" dur="14s" repeatCount="indefinite"/>
   </circle>
 
   <circle cx="1100" cy="20" r="150" fill="url(#glow)">
-    <animate attributeName="r" values="130;175;130" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="r"
+      values="120;170;120" dur="17s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Animated wave -->
+  <!-- Subtle tech grid -->
+  <g stroke="#A8DCC2" stroke-width=".6" opacity=".07">
+    <path d="M0 40H1200 M0 85H1200 M0 130H1200"/>
+    <path d="M150 0V170 M300 0V170 M450 0V170 M600 0V170 M750 0V170 M900 0V170 M1050 0V170"/>
+  </g>
+
+  <!-- Animated waves -->
   <path d="M0 35 Q300 95 600 35 T1200 50"
-    fill="none" stroke="#A8DCC2" stroke-opacity=".18" stroke-width="2">
+    fill="none" stroke="#A8DCC2"
+    stroke-opacity=".16" stroke-width="1.5">
     <animate attributeName="d"
       values="M0 35 Q300 95 600 35 T1200 50;M0 50 Q300 5 600 55 T1200 35;M0 35 Q300 95 600 35 T1200 50"
-      dur="10s" repeatCount="indefinite"/>
+      dur="20s" repeatCount="indefinite"/>
   </path>
 
-  <!-- Moving accent -->
-  <rect x="0" y="36" width="1200" height="1.5" fill="url(#accent)" opacity=".6">
-    <animate attributeName="opacity" values=".2;.8;.2" dur="4s" repeatCount="indefinite"/>
-  </rect>
+  <path d="M0 150 Q300 110 600 150 T1200 140"
+    fill="none" stroke="#A8DCC2"
+    stroke-opacity=".10" stroke-width="1.5">
+    <animate attributeName="d"
+      values="M0 150 Q300 110 600 150 T1200 140;M0 140 Q300 175 600 140 T1200 150;M0 150 Q300 110 600 150 T1200 140"
+      dur="24s" repeatCount="indefinite"/>
+  </path>
 
   <!-- Floating particles -->
   <g fill="#A8DCC2">
-    <circle cx="200" cy="125" r="2" opacity=".5">
-      <animate attributeName="cy" values="125;110;125" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".2;.8;.2" dur="5s" repeatCount="indefinite"/>
+    <circle cx="200" cy="125" r="2">
+      <animate attributeName="cy" values="125;105;125"
+        dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".2;.8;.2"
+        dur="9s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1000" cy="115" r="2" opacity=".5">
-      <animate attributeName="cy" values="115;98;115" dur="6s" repeatCount="indefinite"/>
+
+    <circle cx="1000" cy="115" r="2">
+      <animate attributeName="cy" values="115;95;115"
+        dur="11s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="400" cy="145" r="1.8" opacity=".4">
-      <animate attributeName="cy" values="145;130;145" dur="7s" repeatCount="indefinite"/>
+
+    <circle cx="400" cy="145" r="1.8">
+      <animate attributeName="cy" values="145;125;145"
+        dur="12s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="800" cy="135" r="2" opacity=".5">
-      <animate attributeName="cy" values="135;118;135" dur="5s" repeatCount="indefinite"/>
+
+    <circle cx="800" cy="135" r="2">
+      <animate attributeName="cy" values="135;115;135"
+        dur="10s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="600" cy="25" r="1.5">
+      <animate attributeName="opacity" values=".2;.8;.2"
+        dur="7s" repeatCount="indefinite"/>
     </circle>
   </g>
 
+  <!-- Moving light beam -->
+  <rect x="-200" y="0" width="150" height="170"
+    fill="url(#beam)" opacity=".12">
+    <animate attributeName="x"
+      values="-200;1300" dur="22s"
+      repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Main tagline glow -->
+  <text x="600" y="87"
+    text-anchor="middle"
+    fill="#A8DCC2"
+    font-family="Arial, sans-serif"
+    font-size="27"
+    font-weight="700"
+    letter-spacing="5"
+    opacity=".3"
+    filter="url(#softGlow)">
+    BUILD · LEARN · IMPROVE
+  </text>
+
   <!-- Main tagline -->
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" dur="1.5s" fill="freeze"/>
-    <text x="600" y="100" text-anchor="middle"
-      fill="#F4F4E9" font-family="Arial, sans-serif"
-      font-size="26" font-weight="700" letter-spacing="5">
+    <animate attributeName="opacity"
+      from="0" to="1" dur="2s" fill="freeze"/>
+
+    <text x="600" y="87"
+      text-anchor="middle"
+      fill="#F4F4E9"
+      font-family="Arial, sans-serif"
+      font-size="27"
+      font-weight="700"
+      letter-spacing="5">
       BUILD · LEARN · IMPROVE
     </text>
   </g>
 
   <!-- Animated underline -->
-  <rect x="480" y="112" width="240" height="1.5" fill="url(#accent)">
-    <animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/>
+  <rect x="460" y="101" width="280" height="1.5"
+    fill="url(#accent)" opacity=".3"/>
+
+  <rect x="460" y="101" width="0" height="1.5"
+    fill="url(#accent)">
+    <animate attributeName="width"
+      values="0;280;0" dur="10s"
+      repeatCount="indefinite"/>
   </rect>
 
-  <!-- Footer subtitle -->
+  <!-- Subtitle -->
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin=".7s" dur="1.5s" fill="freeze"/>
-    <text x="600" y="140" text-anchor="middle"
-      fill="#A8DCC2" font-family="Arial, sans-serif"
-      font-size="12" letter-spacing="3">
+    <animate attributeName="opacity"
+      from="0" to="1" begin=".8s"
+      dur="2s" fill="freeze"/>
+
+    <text x="600" y="130"
+      text-anchor="middle"
+      fill="#A8DCC2"
+      font-family="Arial, sans-serif"
+      font-size="12"
+      letter-spacing="3">
       THANK YOU FOR VISITING MY PROFILE
     </text>
   </g>
+
+  <!-- Closing signature -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      from="0" to=".65" begin="1.5s"
+      dur="2s" fill="freeze"/>
+
+    <text x="600" y="151"
+      text-anchor="middle"
+      fill="#F4F4E9"
+      font-family="Arial, sans-serif"
+      font-size="9"
+      letter-spacing="3">
+      KEEP BUILDING. KEEP GROWING.
+    </text>
+  </g>
+
+  <!-- Border -->
+  <rect x="2" y="2" width="1196" height="166"
+    rx="15" fill="none"
+    stroke="#A8DCC2" stroke-opacity=".25"/>
+
+  <rect x="2" y="2" width="1196" height="166"
+    rx="15" fill="none"
+    stroke="#A8DCC2" stroke-width="1"
+    stroke-dasharray="80 2400" opacity=".6">
+    <animate attributeName="stroke-dashoffset"
+      from="0" to="-2480" dur="25s"
+      repeatCount="indefinite"/>
+  </rect>
+
+</g>
 </svg>
