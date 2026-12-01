@@ -1,102 +1,171 @@
-<div align="center"><img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Apps, Game development" /><a href="https://github.com/Prayush-Shrestha">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2E8B6A&center=true&vCenter=true&width=850&height=45&lines=Building+web+and+software+applications.;Developing+mobile+and+desktop+apps.;Creating+2D+and+3D+games.;Exploring+AI+and+machine+learning.;Turning+data+into+insights.;Building+data+pipelines+and+cloud+solutions." alt="Building web and software applications, developing mobile and desktop apps, creating 2D and 3D games, exploring AI and machine learning, data analytics, data engineering and cloud." />
+<div align="center">
+
+<img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Apps, Game development" />
+
+<a href="https://github.com/Prayush-Shrestha">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=2E8B6A&center=true&vCenter=true&width=700&height=45&lines=Building+useful+software.;Exploring+intelligent+systems.;Turning+data+into+insights." alt="Building useful software, Mobile Apps, Games. Exploring intelligent systems. Turning data into insights." />
 </a>
+
+<br/>
+
 <a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
 <a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=for-the-badge&logo=gmail&logoColor=F4F4E9" alt="Email"/></a>
-</div>01 / About Me
-Hi, I'm Prayush Shrestha, a BSc (Hons) Computing student and software developer based in Kathmandu, Nepal.
 
-I enjoy turning ideas into practical digital products, from full-stack web applications and mobile or desktop apps to interactive games, machine learning projects and data-driven solutions. My interests include software engineering, web development, app development, game development, AI and machine learning, data analytics, data engineering and cloud computing.
+</div>
+
+---
+
+## 01 / About Me
+
+Hi, I'm **Prayush Shrestha**, a BSc (Hons) Computing student and software developer based in Kathmandu, Nepal.
+
+I like turning ideas into practical software, from full-stack web applications to machine learning experiments and data analysis. My interests meet at **software development,software engineering, AI and machine learning, data analytics, data engineering and cloud engineering**.
 
 Right now I'm strengthening my foundation through hands-on projects, experiments and steady learning.
 
-What I'm working on
-- Software & Web: full-stack applications, frontend experiences and backend systems
-- Mobile & Desktop Apps: application development and user-focused experiences
-- AI and ML: machine learning experiments and AI-powered applications
-- Data: analysis, visualization and reporting
-- Data engineering: data processing, ETL and data pipeline concepts
-- Cloud: cloud technologies and application deployment
-- Games: 2D and 3D game development, gameplay systems and interactive experiences
-02 / Selected Projects
+**What I'm working on**
+
+- **Web:** full-stack web applications and backend systems
+- **AI and ML:** machine learning experiments and AI-powered applications
+- **Data:** analysis, visualization and reporting
+- **Data engineering:** data processing, ETL and data pipeline concepts
+- **Cloud:** cloud technologies and application deployment
+- **Games:** interactive applications and game development
+
+---
+
+## 02 / Selected Projects
+
 A selection of projects that represent my development journey and interests across software, AI, data and interactive applications.
+
 <table>
 <tr>
-<td width="50%" valign="top">01. NEPSE Direction Tracker
+<td width="50%" valign="top">
+
+### 01. NEPSE Direction Tracker
+
 A stock market direction prediction dashboard using a Python FastAPI backend and Random Forest machine learning models to estimate the next-session direction of NEPSE-listed stocks.
 
-Stack: Python · FastAPI · Random Forest · Next.js
+**Stack:** Python · FastAPI · Random Forest · Next.js
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/AI-Prediction)
+
 </td>
-<td width="50%" valign="top">02. AI Research Helper
+<td width="50%" valign="top">
+
+### 02. AI Research Helper
+
 An AI-focused project exploring ways to support research-related tasks through software.
 
-Focus: Artificial Intelligence · Research Tools · Software Development
+**Focus:** Artificial Intelligence · Research Tools · Software Development
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/ai-research-helper)
+
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">03. PSPerfume
+<td width="50%" valign="top">
+
+### 03. PSPerfume
+
 A perfume e-commerce project focused on creating a modern online shopping experience.
 
-Stack: Next.js · Node.js · Express.js · MongoDB · Clerk
+**Stack:** Next.js · Node.js · Express.js · MongoDB · Clerk
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/PSPerfume)
+
 </td>
-<td width="50%" valign="top">04. TaskFlow Management System
+<td width="50%" valign="top">
+
+### 04. TaskFlow Management System
+
 A task management application for organizing tasks, priorities, deadlines and work assignments.
 
-Stack: React · Node.js · MySQL
+**Stack:** React · Node.js · MySQL
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/TaskFlow-Management-System)
+
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">05. SewaPortal
+<td width="50%" valign="top">
+
+### 05. SewaPortal
+
 A community services portal providing public service information, document storage, application tracking, payment management, community polls and issue reporting.
 
-Focus: Web Development · Community Services
+**Focus:** Web Development · Community Services
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/SewaPortal)
+
 </td>
-<td width="50%" valign="top">06. Hamro Khata Dashboard
+<td width="50%" valign="top">
+
+### 06. Hamro Khata Dashboard
+
 A dashboard project focused on organizing tasks and presenting management information through a user interface.
 
-Focus: Dashboard Development · Web Development
+**Focus:** Dashboard Development · Web Development
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/hamrokhata-dashboard)
+
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">07. 3D Ball
+<td width="50%" valign="top">
+
+### 07. 3D Ball
+
 A 3D game project exploring ball movement, physics and interactive gameplay.
 
-Focus: 3D Game Development · Game Mechanics
+**Focus:** 3D Game Development · Game Mechanics
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/3D-Ball)
+
 </td>
-<td width="50%" valign="top">08. 2D Car Racing
+<td width="50%" valign="top">
+
+### 08. 2D Car Racing
+
 A 2D car racing game project exploring game mechanics and interactive gameplay.
 
-Focus: 2D Game Development · Game Logic
+**Focus:** 2D Game Development · Game Logic
 
-View Repository →
+[View Repository →](https://github.com/Prayush-Shrestha/2Dcarracing)
+
 </td>
 </tr>
-</table><div align="center">
+</table>
+
+<div align="center">
+
+<br/>
+
 <a href="https://github.com/Prayush-Shrestha?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-183B32?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="Explore all GitHub projects"/>
 </a>
 
+<br/><br/>
 
-More projects, experiments and development work.
-</div>03 / Technology Stack
-<div align="center">THE TOOLS BEHIND MY WORK
-Technologies I use, practise and explore through projects and learning.
-</div>01 — Programming Languages
+*More projects, experiments and development work.*
+
+</div>
+
+---
+
+## 03 / Technology Stack
+
+<div align="center">
+
+### THE TOOLS BEHIND MY WORK
+
+*Technologies I use, practise and explore through projects and learning.*
+
+</div>
+
+### 01 — Programming Languages
+
 <div align="center">
 <table>
 <tr>
@@ -108,7 +177,10 @@ Technologies I use, practise and explore through projects and learning.
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=cpp" width="42" alt="C++"/><br/>C++</td>
 </tr>
 </table>
-</div>02 — Frontend Development
+</div>
+
+### 02 — Frontend Development
+
 <div align="center">
 <table>
 <tr>
@@ -120,7 +192,10 @@ Technologies I use, practise and explore through projects and learning.
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=bootstrap" width="42" alt="Bootstrap"/><br/>Bootstrap</td>
 </tr>
 </table>
-</div>03 — Backend & Databases
+</div>
+
+### 03 — Backend & Databases
+
 <div align="center">
 <table>
 <tr>
@@ -131,8 +206,14 @@ Technologies I use, practise and explore through projects and learning.
 <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mongodb" width="42" alt="MongoDB"/><br/>MongoDB</td>
 </tr>
 </table>
-</div>04 — AI, Machine Learning & Data
-<div align="center">DATA ANALYTICS & VISUALIZATION
+</div>
+
+### 04 — AI, Machine Learning & Data
+
+<div align="center">
+
+**DATA ANALYTICS & VISUALIZATION**
+
 <table>
 <tr>
 <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="42" alt="Python"/><br/>Python</td>
@@ -141,13 +222,19 @@ Technologies I use, practise and explore through projects and learning.
 <td align="center" width="110"><img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=plotly&logoColor=white" height="25" alt="Matplotlib"/><br/>Matplotlib</td>
 <td align="center" width="110"><img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logo=python&logoColor=white" height="25" alt="Seaborn"/><br/>Seaborn</td>
 </tr>
-</table><table>
+</table>
+
+<table>
 <tr>
 <td align="center" width="140"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=222222" height="25" alt="Power BI"/><br/>Power BI</td>
 <td align="center" width="140"><img src="https://skillicons.dev/icons?i=mysql" width="42" alt="SQL"/><br/>SQL</td>
 </tr>
 </table>
-AI / MACHINE LEARNING
+
+<br/>
+
+**AI / MACHINE LEARNING**
+
 <table>
 <tr>
 <td align="center" width="130"><img src="https://skillicons.dev/icons?i=python" width="42" alt="Python"/><br/>Python</td>
@@ -162,7 +249,11 @@ AI / MACHINE LEARNING
 <td align="center" width="130"><img src="https://img.shields.io/badge/Data_Preprocessing-244D40?style=flat&logo=python&logoColor=white" height="25" alt="Data Preprocessing"/><br/>Data Preprocessing</td>
 </tr>
 </table>
-DATA ENGINEERING
+
+<br/>
+
+**DATA ENGINEERING**
+
 <table>
 <tr>
 <td align="center" width="130"><img src="https://skillicons.dev/icons?i=mysql" width="42" alt="MySQL"/><br/>MySQL</td>
@@ -171,7 +262,13 @@ DATA ENGINEERING
 <td align="center" width="130"><img src="https://img.shields.io/badge/Data_Pipelines-244D40?style=flat&logo=apacheairflow&logoColor=white" height="25" alt="Data Pipelines"/><br/>Data Pipelines</td>
 </tr>
 </table>
-</div>05 — Development Tools & Platforms
+
+<br/>
+
+</div>
+
+### 05 — Development Tools & Platforms
+
 <div align="center">
 <table>
 <tr>
@@ -182,10 +279,16 @@ DATA ENGINEERING
 <td align="center" width="110"><img src="https://skillicons.dev/icons?i=arduino" width="42" alt="Arduino"/><br/>Arduino</td>
 </tr>
 </table>
-</div>04 / Data Analytics & Engineering
+</div>
+
+---
+
+## 04 / Data Analytics & Engineering
+
 I'm developing a stronger foundation in data analytics and engineering through data-focused learning and practical projects.
 
-Data Analytics
+**Data Analytics**
+
 - Python for Data Analysis
 - Pandas and NumPy
 - Data Cleaning and Preparation
@@ -194,15 +297,22 @@ Data Analytics
 - SQL and MySQL
 - Data Visualization
 - Business Intelligence and Power BI
-Data Engineering
+
+**Data Engineering**
+
 - Data Processing and Transformation
 - ETL Concepts
 - Data Pipeline Fundamentals
 - Database Design and Management
 - Cloud Computing Fundamentals
 - Data Infrastructure Concepts
-05 / Current Learning Path
-Artificial Intelligence & Machine Learning
+
+---
+
+## 05 / Current Learning Path
+
+### Artificial Intelligence & Machine Learning
+
 - Python for AI and Machine Learning
 - Machine Learning Fundamentals
 - Supervised Learning and Classification
@@ -210,7 +320,9 @@ Artificial Intelligence & Machine Learning
 - Random Forest and Model Evaluation
 - Data Preprocessing and Feature Engineering
 - AI-Powered Application Development
-Data Analytics & Data Engineering
+
+### Data Analytics & Data Engineering
+
 - Python for Data Analysis
 - Pandas and NumPy
 - Data Cleaning and Transformation
@@ -220,7 +332,9 @@ Data Analytics & Data Engineering
 - Data Visualization and Power BI
 - ETL Processes and Data Pipeline Fundamentals
 - Cloud Computing and Data Infrastructure
-Web & Software Development
+
+### Web & Software Development
+
 - React, Next.js and TypeScript
 - Responsive Web Design and UI Development
 - Full-Stack Web Application Development
@@ -228,13 +342,9 @@ Web & Software Development
 - Clean, Reusable and Maintainable Code
 - REST API Development
 - Git, GitHub and Version Control
-Mobile & Desktop Application Development
-- Application Interface and User Experience Design
-- Mobile and Desktop Application Fundamentals
-- Application Structure, Navigation and State Management
-- Connecting Applications with APIs and Databases
-- Testing, Debugging and Packaging Applications
-Game Development
+
+### Game Development
+
 - Godot Engine and GDScript
 - 2D Game Development and Game Mechanics
 - 3D Game Development and Scene Design
@@ -256,46 +366,84 @@ Game Development
 - Game Optimization and Performance
 - Debugging and Testing Gameplay
 - Exporting and Publishing Games for PC and Web
-Cloud & Development Tools
+
+### Cloud & Development Tools
+
 - Cloud Computing Fundamentals
 - AWS Services and Cloud Infrastructure
 - Git and GitHub Workflows
 - Development Environments and Debugging
 - Application Deployment Fundamentals
-06 / Other Projects
-More experiments and smaller applications from my development journey.
-Project	Description
-Smart Coursework	Python-based coursework data preparation project
-Wallora	Personal modern web experience
-To-Do-List	Daily task management application
-Expense-Tracker	Expense tracking with balance calculations
-Currency	Currency conversion using web technologies
-Wecare-Store	Store management project
-Rock Paper Scissors	JavaScript game demonstrating game logic
-Tic Tac Toe	Browser-based game with win and draw detection
-Background Color Change	Interactive background color changing application
-Modern Business	Responsive business website
-Bootstrap	Bootstrap learning and development
-Calculator	Calculator application built with Python
 
+---
+
+## 06 / Other Projects
+
+More experiments and smaller applications from my development journey.
+
+| Project | Description |
+|:--|:--|
+| [Smart Coursework](https://github.com/Prayush-Shrestha/Smart-Coursework) | Python-based coursework data preparation project |
+| [Wallora](https://github.com/Prayush-Shrestha/wallora) | Personal modern web experience |
+| [To-Do-List](https://github.com/Prayush-Shrestha/To-Do-List) | Daily task management application |
+| [Expense-Tracker](https://github.com/Prayush-Shrestha/Expense-Tracker) | Expense tracking with balance calculations |
+| [Currency](https://github.com/Prayush-Shrestha/Currency) | Currency conversion using web technologies |
+| [Wecare-Store](https://github.com/Prayush-Shrestha/Wecare-Store) | Store management project |
+| [Rock Paper Scissors](https://github.com/Prayush-Shrestha/rock-paper-scissors) | JavaScript game demonstrating game logic |
+| [Tic Tac Toe](https://github.com/Prayush-Shrestha/tic-tac-toe) | Browser-based game with win and draw detection |
+| [Background Color Change](https://github.com/Prayush-Shrestha/Background-Color-Change) | Interactive background color changing application |
+| [Modern Business](https://github.com/Prayush-Shrestha/Modern-Business) | Responsive business website |
+| [Bootstrap](https://github.com/Prayush-Shrestha/bootstrap) | Bootstrap learning and development |
+| [Calculator](https://github.com/Prayush-Shrestha/calculator) | Calculator application built with Python |
 
 <div align="center">
-</div>07 / GitHub Statistics
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=Prayush-Shrestha&show_icons=true&hide_border=true&bg_color=101B18&title_color=A8DCC2&text_color=F4F4E9&icon_color=8FCBB0&rank_icon=github" alt="GitHub statistics"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prayush-Shrestha&layout=compact&hide_border=true&bg_color=101B18&title_color=A8DCC2&text_color=F4F4E9" alt="Most used programming languages"/>
 
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-183B32?style=for-the-badge&logo=github&logoColor=F4F4E9)](https://github.com/Prayush-Shrestha?tab=repositories)
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Prayush-Shrestha&hide_border=true&background=101B18&ring=8FCBB0&fire=A8DCC2&currStreakLabel=A8DCC2&sideLabels=F4F4E9&currStreakNum=F4F4E9&sideNums=F4F4E9&dates=8A9B91" alt="GitHub contribution streak"/>
+</div>
 
+---
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prayush-Shrestha&bg_color=101B18&color=A8DCC2&line=8FCBB0&point=F4F4E9&area=true&hide_border=true" alt="GitHub contribution activity graph"/></div>08 / Connect With Me
-<div align="center">I'm always interested in learning, building projects and connecting with people
-across software, web and app development, games, AI, data and cloud.
+## 07 / GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Prayush-Shrestha&show_icons=true&hide_border=true&bg_color=101B18&title_color=A8DCC2&text_color=F4F4E9&icon_color=8FCBB0&rank_icon=github" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prayush-Shrestha&layout=compact&hide_border=true&bg_color=101B18&title_color=A8DCC2&text_color=F4F4E9" alt="Most used programming languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Prayush-Shrestha&hide_border=true&background=FFFFFF&ring=183B32&fire=244D40&currStreakLabel=183B32&sideLabels=183B32&currStreakNum=183B32&sideNums=183B32&dates=687A70" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prayush-Shrestha&bg_color=101B18&color=A8DCC2&line=8FCBB0&point=F4F4E9&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+
+</div>
+
+---
+
+---
+
+## 08 / Connect With Me
+
+<div align="center">
+
+I'm always interested in learning, building projects and connecting with people<br/>in software development, AI and data.
+
+<br/>
 
 <a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
 <a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=for-the-badge&logo=gmail&logoColor=F4F4E9" alt="Email"/></a>
 
-
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1500&color=2E8B6A&center=true&vCenter=true&width=700&height=40&lines=Curiosity+drives+the+process.;Consistency+builds+the+results." alt="Curiosity drives the process. Consistency builds the results." />
-<img src="./footer.svg" width="100%" alt="Build Learn Improve, thank you for visiting my profile" /></div>
+
+<br/>
+
+<img src="./footer.svg" width="100%" alt="Build Learn Improve, thank you for visiting my profile" />
+
+</div>
