@@ -2,8 +2,12 @@
 
 <img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Apps, Game development" />
 
+
 <a href="https://github.com/Prayush-Shrestha">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=2E8B6A&center=true&vCenter=true&width=700&height=45&lines=Building+useful+software.;Exploring+intelligent+systems.;Turning+data+into+insights." alt="Building useful software, Mobile Apps, Games. Exploring intelligent systems. Turning data into insights." />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2E8B6A&center=true&vCenter=true&width=850&height=50&lines=Building+Full-Stack+Web+Applications.;Developing+Software+%26+Applications.;Creating+Mobile+%26+Desktop+Applications.;Exploring+2D+%26+3D+Game+Development.;Building+AI+%26+Machine+Learning+Projects.;Turning+Data+into+Meaningful+Insights.;Exploring+Data+Analytics+%26+Visualization.;Building+Data+Pipelines+%26+Engineering+Solutions.;Learning+Cloud+Computing+%26+Technologies."
+    alt="Full-Stack Web Development, Software Development, Mobile and Desktop Applications, Game Development, AI and Machine Learning, Data Analytics, Data Engineering and Cloud Computing"
+  />
 </a>
 
 <br/>
