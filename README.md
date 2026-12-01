@@ -1,25 +1,24 @@
-<div align="center"><img src="./header.svg" width="100%" alt="Prayush Shrestha — Software Developer" /><a href="https://github.com/Prayush-Shrestha">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A8DCC2&center=true&vCenter=true&width=900&height=50&lines=Building+Web+Applications+%26+Software;Developing+Mobile+%26+Desktop+Applications;Creating+2D+%26+3D+Games;Exploring+Artificial+Intelligence+%26+Machine+Learning;Working+with+Data+Analytics+%26+Visualization;Building+Data+Pipelines+%26+Engineering+Solutions;Exploring+Cloud+Computing+%26+Deployment" alt="Web and software development; mobile and desktop apps; 2D and 3D games; AI and machine learning; data analytics; data engineering; cloud computing." />
-</a><p><strong>WEB & SOFTWARE</strong> · <strong>MOBILE & DESKTOP APPS</strong> · <strong>2D & 3D GAMES</strong><br/>
-<strong>AI / ML</strong> · <strong>DATA ANALYTICS</strong> · <strong>DATA ENGINEERING</strong> · <strong>CLOUD</strong></p><p>
-<a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=flat-square&logo=github&logoColor=F4F4E9" alt="GitHub" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=flat-square&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=flat-square&logo=gmail&logoColor=F4F4E9" alt="Email" /></a>
-</p></div>01 / About Me
+<div align="center"><img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Apps, Game development" /><a href="https://github.com/Prayush-Shrestha">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2E8B6A&center=true&vCenter=true&width=850&height=45&lines=Building+web+and+software+applications.;Developing+mobile+and+desktop+apps.;Creating+2D+and+3D+games.;Exploring+AI+and+machine+learning.;Turning+data+into+insights.;Building+data+pipelines+and+cloud+solutions." alt="Building web and software applications, developing mobile and desktop apps, creating 2D and 3D games, exploring AI and machine learning, data analytics, data engineering and cloud." />
+</a>
+<a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
+<a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=for-the-badge&logo=gmail&logoColor=F4F4E9" alt="Email"/></a>
+</div>01 / About Me
 Hi, I'm Prayush Shrestha, a BSc (Hons) Computing student and software developer based in Kathmandu, Nepal.
 
-I enjoy turning ideas into practical software. My interests span software engineering, web development, mobile and desktop application development, 2D and 3D game development, artificial intelligence and machine learning, data analytics, data engineering, and cloud computing.
+I enjoy turning ideas into practical digital products, from full-stack web applications and mobile or desktop apps to interactive games, machine learning projects and data-driven solutions. My interests include software engineering, web development, app development, game development, AI and machine learning, data analytics, data engineering and cloud computing.
 
 Right now I'm strengthening my foundation through hands-on projects, experiments and steady learning.
 
 What I'm working on
-- Web: full-stack web applications and backend systems
-- App development: exploring mobile and desktop application interfaces, functionality and user experiences
+- Software & Web: full-stack applications, frontend experiences and backend systems
+- Mobile & Desktop Apps: application development and user-focused experiences
 - AI and ML: machine learning experiments and AI-powered applications
 - Data: analysis, visualization and reporting
 - Data engineering: data processing, ETL and data pipeline concepts
 - Cloud: cloud technologies and application deployment
-- Game development: 2D and 3D gameplay, mechanics and interactive experiences
+- Games: 2D and 3D game development, gameplay systems and interactive experiences
 02 / Selected Projects
 A selection of projects that represent my development journey and interests across software, AI, data and interactive applications.
 <table>
@@ -95,7 +94,6 @@ View Repository →
 
 More projects, experiments and development work.
 </div>03 / Technology Stack
-The languages, frameworks and tools I use or am currently exploring through coursework and personal projects.
 <div align="center">THE TOOLS BEHIND MY WORK
 Technologies I use, practise and explore through projects and learning.
 </div>01 — Programming Languages
@@ -173,7 +171,7 @@ DATA ENGINEERING
 <td align="center" width="130"><img src="https://img.shields.io/badge/Data_Pipelines-244D40?style=flat&logo=apacheairflow&logoColor=white" height="25" alt="Data Pipelines"/><br/>Data Pipelines</td>
 </tr>
 </table>
-</div>05 — Game Development & Tools
+</div>05 — Development Tools & Platforms
 <div align="center">
 <table>
 <tr>
@@ -184,11 +182,7 @@ DATA ENGINEERING
 <td align="center" width="110"><img src="https://skillicons.dev/icons?i=arduino" width="42" alt="Arduino"/><br/>Arduino</td>
 </tr>
 </table>
-</div>06 — Application & Game Development Focus
-- Application development: user interfaces, application logic, API integration and responsive experiences
-- Mobile and desktop apps: currently exploring application development concepts and workflows
-- Game development: Godot, GDScript, 2D/3D scenes, player controls, physics, collisions and gameplay systems
-04 / Data Analytics & Engineering
+</div>04 / Data Analytics & Engineering
 I'm developing a stronger foundation in data analytics and engineering through data-focused learning and practical projects.
 
 Data Analytics
@@ -226,16 +220,20 @@ Data Analytics & Data Engineering
 - Data Visualization and Power BI
 - ETL Processes and Data Pipeline Fundamentals
 - Cloud Computing and Data Infrastructure
-Web, App & Software Development
+Web & Software Development
 - React, Next.js and TypeScript
 - Responsive Web Design and UI Development
 - Full-Stack Web Application Development
-- Mobile and desktop application development fundamentals
-- User interface design, application logic and API integration
 - JavaScript Programming and Application Logic
 - Clean, Reusable and Maintainable Code
 - REST API Development
 - Git, GitHub and Version Control
+Mobile & Desktop Application Development
+- Application Interface and User Experience Design
+- Mobile and Desktop Application Fundamentals
+- Application Structure, Navigation and State Management
+- Connecting Applications with APIs and Databases
+- Testing, Debugging and Packaging Applications
 Game Development
 - Godot Engine and GDScript
 - 2D Game Development and Game Mechanics
@@ -290,9 +288,8 @@ Calculator	Calculator application built with Python
 
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prayush-Shrestha&bg_color=101B18&color=A8DCC2&line=8FCBB0&point=F4F4E9&area=true&hide_border=true" alt="GitHub contribution activity graph"/></div>08 / Connect With Me
-<div align="center">I enjoy building across web, mobile and desktop applications, and creating 2D/3D games.
-
-I'm also exploring AI and machine learning, data analytics, data engineering and cloud technologies.
+<div align="center">I'm always interested in learning, building projects and connecting with people
+across software, web and app development, games, AI, data and cloud.
 
 <a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
@@ -300,5 +297,5 @@ I'm also exploring AI and machine learning, data analytics, data engineering and
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1200&color=A8DCC2&center=true&vCenter=true&width=800&height=38&lines=Curiosity+drives+the+process.;Build+with+purpose.+Learn+continuously.;Consistency+turns+ideas+into+results." alt="Curiosity drives the process. Build with purpose. Learn continuously. Consistency turns ideas into results." />
-<img src="./footer.svg" width="100%" alt="Build, learn and improve. Thank you for visiting my profile." /></div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1500&color=2E8B6A&center=true&vCenter=true&width=700&height=40&lines=Curiosity+drives+the+process.;Consistency+builds+the+results." alt="Curiosity drives the process. Consistency builds the results." />
+<img src="./footer.svg" width="100%" alt="Build Learn Improve, thank you for visiting my profile" /></div>
