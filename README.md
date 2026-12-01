@@ -5,10 +5,11 @@
 
 <a href="https://github.com/Prayush-Shrestha">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2E8B6A&center=true&vCenter=true&width=850&height=50&lines=Building+Full-Stack+Web+Applications.;Developing+Software+%26+Applications.;Creating+Mobile+%26+Desktop+Applications.;Exploring+2D+%26+3D+Game+Development.;Building+AI+%26+Machine+Learning+Projects.;Turning+Data+into+Meaningful+Insights.;Exploring+Data+Analytics+%26+Visualization.;Building+Data+Pipelines+%26+Engineering+Solutions.;Learning+Cloud+Computing+%26+Technologies."
-    alt="Full-Stack Web Development, Software Development, Mobile and Desktop Applications, Game Development, AI and Machine Learning, Data Analytics, Data Engineering and Cloud Computing"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2E8B6A&center=true&vCenter=true&width=850&height=50&lines=Building+Full-Stack+Web+Applications.;Developing+Modern+Software+Solutions.;Creating+Mobile+%26+Desktop+Applications.;Exploring+2D+%26+3D+Game+Development.;Building+AI+%26+Machine+Learning+Projects.;Turning+Data+into+Meaningful+Insights.;Developing+Data+Pipelines+%26+ETL+Workflows.;Exploring+Cloud+Computing+%26+Infrastructure.;Building+APIs+%26+Backend+Systems.;Turning+Ideas+into+Real-World+Projects.;Solving+Problems+Through+Code.;Learning%2C+Building+%26+Improving+Every+Day."
+    alt="Software Development, Web Development, Mobile and Desktop Apps, Game Development, AI, Machine Learning, Data Analytics, Data Engineering and Cloud"
   />
 </a>
+
 
 <br/>
 
