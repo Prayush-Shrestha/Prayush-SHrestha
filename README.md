@@ -1,10 +1,24 @@
-# Prayush Shrestha
+<div align="center">
 
-**Computing student building backend systems and data products.**
+<img src="./header.svg" width="100%" alt="Prayush Shrestha" />
 
-I'm pursuing a BSc (Hons) in Computing and I'm based in Kathmandu, Nepal.
+<p><strong>Computing student building backend systems and data products.</strong></p>
+
+<p>I'm pursuing a BSc (Hons) in Computing and I'm based in Kathmandu, Nepal.</p>
+
+<a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
+<a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=for-the-badge&logo=gmail&logoColor=F4F4E9" alt="Email"/></a>
+
+</div>
+
+---
 
 ## Selected Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### CampusPulse
 
@@ -12,11 +26,19 @@ I built a campus event and club management app with role-based workflows for eve
 
 [Repository](https://github.com/Prayush-Shrestha/CampusPulse) · [Local demo walkthrough](https://github.com/Prayush-Shrestha/CampusPulse#suggested-local-demo-script)
 
+</td>
+<td width="50%" valign="top">
+
 ### EcoPulse AI
 
 I built a data pipeline and dashboard that turn household electricity readings into energy forecasts and anomaly reports.
 
 [Repository](https://github.com/Prayush-Shrestha/EcoPulse-AI) · [Forecast dashboard screenshot](https://github.com/Prayush-Shrestha/EcoPulse-AI/blob/main/docs/screenshots/phase7/forecasting.png)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### Lumina
 
@@ -24,11 +46,18 @@ I built a research workspace that indexes uploaded papers and answers questions 
 
 [Repository](https://github.com/Prayush-Shrestha/ai-research-helper) · [Cited answer screenshot](https://github.com/Prayush-Shrestha/ai-research-helper/blob/main/docs/demo-qa-citation.png)
 
+</td>
+<td width="50%" valign="top">
+
 ### Moodly
 
 I built a local-first Flutter app for mood check-ins and journaling that saves entries and keeps them accessible offline.
 
 [Repository](https://github.com/Prayush-Shrestha/moodly) · [Offline journal screenshot](https://github.com/Prayush-Shrestha/moodly/blob/main/docs/screenshots/05_persisted_journal_detail.png)
+
+</td>
+</tr>
+</table>
 
 ---
 
