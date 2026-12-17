@@ -2,8 +2,6 @@
 
 <img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Apps, Game development" />
 
-<p><strong>Computing student building backend systems and data products.</strong></p>
-
 
 <a href="https://github.com/Prayush-Shrestha">
   <img
