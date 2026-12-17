@@ -1,165 +1,38 @@
-<div align="center">
+# Prayush Shrestha
 
-<img src="./header.svg" width="100%" alt="Prayush Shrestha, Software Developer, AI/ML, Data Analytics, Data Engineering and Cloud, Mobile Apps, Game development" />
+**Computing student building backend systems and data products.**
 
+I'm pursuing a BSc (Hons) in Computing and I'm based in Kathmandu, Nepal.
 
-<a href="https://github.com/Prayush-Shrestha">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2E8B6A&center=true&vCenter=true&width=850&height=50&lines=Building+Full-Stack+Web+Applications.;Developing+Modern+Software+Solutions.;Creating+Mobile+%26+Desktop+Applications.;Exploring+2D+%26+3D+Game+Development.;Building+AI+%26+Machine+Learning+Projects.;Turning+Data+into+Meaningful+Insights.;Developing+Data+Pipelines+%26+ETL+Workflows.;Exploring+Cloud+Computing+%26+Infrastructure.;Building+APIs+%26+Backend+Systems.;Turning+Ideas+into+Real-World+Projects.;Solving+Problems+Through+Code.;Learning%2C+Building+%26+Improving+Every+Day."
-    alt="Software Development, Web Development, Mobile and Desktop Apps, Game Development, AI, Machine Learning, Data Analytics, Data Engineering and Cloud"
-  />
-</a>
+## Selected Projects
 
+### CampusPulse
 
-<br/>
+I built a campus event and club management app with role-based workflows for event submission, approval, registration, and attendance.
 
-<a href="https://github.com/Prayush-Shrestha"><img src="https://img.shields.io/badge/GitHub-101B18?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/prayushshrestha07/"><img src="https://img.shields.io/badge/LinkedIn-183B32?style=for-the-badge&logo=linkedin&logoColor=A8DCC2" alt="LinkedIn"/></a>
-<a href="mailto:prayush1823@gmail.com"><img src="https://img.shields.io/badge/Email-244D40?style=for-the-badge&logo=gmail&logoColor=F4F4E9" alt="Email"/></a>
+[Repository](https://github.com/Prayush-Shrestha/CampusPulse) · [Local demo walkthrough](https://github.com/Prayush-Shrestha/CampusPulse#suggested-local-demo-script)
 
-</div>
+### EcoPulse AI
 
----
+I built a data pipeline and dashboard that turn household electricity readings into energy forecasts and anomaly reports.
 
-## 01 / About Me
+[Repository](https://github.com/Prayush-Shrestha/EcoPulse-AI) · [Forecast dashboard screenshot](https://github.com/Prayush-Shrestha/EcoPulse-AI/blob/main/docs/screenshots/phase7/forecasting.png)
 
-Hi, I'm **Prayush Shrestha**, a BSc (Hons) Computing student and software developer based in Kathmandu, Nepal.
+### Lumina
 
-I like turning ideas into practical software, from full-stack web applications to machine learning experiments and data analysis. My interests meet at **software development,software engineering, AI and machine learning, data analytics, data engineering and cloud engineering**.
+I built a research workspace that indexes uploaded papers and answers questions with page-level source citations.
 
-Right now I'm strengthening my foundation through hands-on projects, experiments and steady learning.
+[Repository](https://github.com/Prayush-Shrestha/ai-research-helper) · [Cited answer screenshot](https://github.com/Prayush-Shrestha/ai-research-helper/blob/main/docs/demo-qa-citation.png)
 
-**What I'm working on**
+### Moodly
 
-- **Web:** full-stack web applications and backend systems
-- **AI and ML:** machine learning experiments and AI-powered applications
-- **Data:** analysis, visualization and reporting
-- **Data engineering:** data processing, ETL and data pipeline concepts
-- **Cloud:** cloud technologies and application deployment
-- **Games:** interactive applications and game development
+I built a local-first Flutter app for mood check-ins and journaling that saves entries and keeps them accessible offline.
+
+[Repository](https://github.com/Prayush-Shrestha/moodly) · [Offline journal screenshot](https://github.com/Prayush-Shrestha/moodly/blob/main/docs/screenshots/05_persisted_journal_detail.png)
 
 ---
 
-## 02 / Selected Projects
-
-A selection of projects that represent my development journey and interests across software, AI, data and interactive applications.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01. NEPSE Direction Tracker
-
-A stock market direction prediction dashboard using a Python FastAPI backend and Random Forest machine learning models to estimate the next-session direction of NEPSE-listed stocks.
-
-**Stack:** Python · FastAPI · Random Forest · Next.js
-
-[View Repository →](https://github.com/Prayush-Shrestha/AI-Prediction)
-
-</td>
-<td width="50%" valign="top">
-
-### 02. AI Research Helper
-
-An AI-focused project exploring ways to support research-related tasks through software.
-
-**Focus:** Artificial Intelligence · Research Tools · Software Development
-
-[View Repository →](https://github.com/Prayush-Shrestha/ai-research-helper)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03. PSPerfume
-
-A perfume e-commerce project focused on creating a modern online shopping experience.
-
-**Stack:** Next.js · Node.js · Express.js · MongoDB · Clerk
-
-[View Repository →](https://github.com/Prayush-Shrestha/PSPerfume)
-
-</td>
-<td width="50%" valign="top">
-
-### 04. TaskFlow Management System
-
-A task management application for organizing tasks, priorities, deadlines and work assignments.
-
-**Stack:** React · Node.js · MySQL
-
-[View Repository →](https://github.com/Prayush-Shrestha/TaskFlow-Management-System)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 05. SewaPortal
-
-A community services portal providing public service information, document storage, application tracking, payment management, community polls and issue reporting.
-
-**Focus:** Web Development · Community Services
-
-[View Repository →](https://github.com/Prayush-Shrestha/SewaPortal)
-
-</td>
-<td width="50%" valign="top">
-
-### 06. Hamro Khata Dashboard
-
-A dashboard project focused on organizing tasks and presenting management information through a user interface.
-
-**Focus:** Dashboard Development · Web Development
-
-[View Repository →](https://github.com/Prayush-Shrestha/hamrokhata-dashboard)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 07. 3D Ball
-
-A 3D game project exploring ball movement, physics and interactive gameplay.
-
-**Focus:** 3D Game Development · Game Mechanics
-
-[View Repository →](https://github.com/Prayush-Shrestha/3D-Ball)
-
-</td>
-<td width="50%" valign="top">
-
-### 08. 2D Car Racing
-
-A 2D car racing game project exploring game mechanics and interactive gameplay.
-
-**Focus:** 2D Game Development · Game Logic
-
-[View Repository →](https://github.com/Prayush-Shrestha/2Dcarracing)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<br/>
-
-<a href="https://github.com/Prayush-Shrestha?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-183B32?style=for-the-badge&logo=github&logoColor=F4F4E9" alt="Explore all GitHub projects"/>
-</a>
-
-<br/><br/>
-
-*More projects, experiments and development work.*
-
-</div>
-
----
-
-## 03 / Technology Stack
+## Technology Stack
 
 <div align="center">
 
@@ -288,7 +161,7 @@ A 2D car racing game project exploring game mechanics and interactive gameplay.
 
 ---
 
-## 04 / Data Analytics & Engineering
+## Data Analytics & Engineering
 
 I'm developing a stronger foundation in data analytics and engineering through data-focused learning and practical projects.
 
@@ -314,7 +187,7 @@ I'm developing a stronger foundation in data analytics and engineering through d
 
 ---
 
-## 05 / Current Learning Path
+## Current Learning Path
 
 ### Artificial Intelligence & Machine Learning
 
@@ -382,12 +255,19 @@ I'm developing a stronger foundation in data analytics and engineering through d
 
 ---
 
-## 06 / Other Projects
+## Other Projects
 
 More experiments and smaller applications from my development journey.
 
 | Project | Description |
 |:--|:--|
+| [NEPSE Direction Tracker](https://github.com/Prayush-Shrestha/AI-Prediction) | A stock market direction prediction dashboard using a Python FastAPI backend and Random Forest machine learning models to estimate the next-session direction of NEPSE-listed stocks. |
+| [PSPerfume](https://github.com/Prayush-Shrestha/PSPerfume) | A perfume e-commerce project focused on creating a modern online shopping experience. |
+| [TaskFlow Management System](https://github.com/Prayush-Shrestha/TaskFlow-Management-System) | A task management application for organizing tasks, priorities, deadlines and work assignments. |
+| [SewaPortal](https://github.com/Prayush-Shrestha/SewaPortal) | A community services portal providing public service information, document storage, application tracking, payment management, community polls and issue reporting. |
+| [Hamro Khata Dashboard](https://github.com/Prayush-Shrestha/hamrokhata-dashboard) | A dashboard project focused on organizing tasks and presenting management information through a user interface. |
+| [3D Ball](https://github.com/Prayush-Shrestha/3D-Ball) | A 3D game project exploring ball movement, physics and interactive gameplay. |
+| [2D Car Racing](https://github.com/Prayush-Shrestha/2Dcarracing) | A 2D car racing game project exploring game mechanics and interactive gameplay. |
 | [Smart Coursework](https://github.com/Prayush-Shrestha/Smart-Coursework) | Python-based coursework data preparation project |
 | [Wallora](https://github.com/Prayush-Shrestha/wallora) | Personal modern web experience |
 | [To-Do-List](https://github.com/Prayush-Shrestha/To-Do-List) | Daily task management application |
@@ -409,7 +289,7 @@ More experiments and smaller applications from my development journey.
 
 ---
 
-## 07 / GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -431,7 +311,7 @@ More experiments and smaller applications from my development journey.
 
 ---
 
-## 08 / Connect With Me
+## Connect With Me
 
 <div align="center">
 
